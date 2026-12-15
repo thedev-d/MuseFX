@@ -1,0 +1,29 @@
+# Maven build output
+target/
+dependency-reduced-pom.xml
+
+# IntelliJ IDEA & IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+
+# Standalone packaging, installers & bundled VLC binaries
+build_stage/
+package_input/
+*.exe
+*.msi
+*.dll
+
+# Java compiled, logs & crash dumps
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
