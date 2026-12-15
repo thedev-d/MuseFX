@@ -1,0 +1,335 @@
+/* ==========================================================================
+   MuseFX — Refined Frosted Glassmorphism Theme (JavaFX CSS)
+   ========================================================================== */
+
+/* Base Root & Focus Reset */
+.root,
+.root-pane {
+    -fx-background-color: transparent;
+    -fx-font-family: "Consolas", "Segoe UI", "Courier New", monospace;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.label {
+    -fx-text-fill: #ececf2;
+    -fx-font-size: 13px;
+}
+
+/* Telemetry Readouts */
+.telemetry-left {
+    -fx-text-fill: #b8c4ff; /* Soft periwinkle */
+    -fx-font-size: 12px;
+}
+.telemetry-center-top {
+    -fx-text-fill: #f0abfc; /* Soft pastel orchid */
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+.telemetry-center-bot {
+    -fx-text-fill: rgba(236, 236, 242, 0.58);
+    -fx-font-size: 11.5px;
+}
+.telemetry-right {
+    -fx-text-fill: rgba(236, 236, 242, 0.58);
+    -fx-font-size: 12px;
+}
+
+/* ==========================================================================
+   Frosted Glass Panels (Layered Sheen + Crisp Hairline Border)
+   ========================================================================== */
+.glass-panel {
+    -fx-background-color:
+            linear-gradient(to bottom, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.015)),
+            rgba(18, 16, 24, 0.58);
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 14px, 13px;
+    -fx-border-color: rgba(255, 255, 255, 0.11);
+    -fx-border-radius: 14px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.32), 20, 0.12, 0, 6);
+}
+
+/* ==========================================================================
+   Minimal Translucent Menu Bar & Context Menus
+   ========================================================================== */
+.menu-bar {
+    -fx-background-color: transparent;
+    -fx-padding: 2px 6px;
+}
+.menu-bar .label {
+    -fx-text-fill: rgba(255, 255, 255, 0.58);
+    -fx-font-size: 12px;
+}
+.menu {
+    -fx-background-radius: 6px;
+    -fx-padding: 4px 8px;
+}
+.menu:hover,
+.menu:showing {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+.menu:hover .label,
+.menu:showing .label {
+    -fx-text-fill: #ffffff;
+}
+
+.context-menu {
+    -fx-background-color: rgba(24, 21, 33, 0.94);
+    -fx-background-radius: 10px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-padding: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.48), 18, 0.18, 0, 6);
+}
+.menu-item {
+    -fx-background-radius: 6px;
+    -fx-padding: 5px 12px;
+}
+.menu-item .label {
+    -fx-text-fill: #e2e4ec;
+    -fx-font-size: 12.5px;
+}
+.menu-item:focused,
+.menu-item:hover {
+    -fx-background-color: rgba(192, 132, 252, 0.28);
+}
+.menu-item:focused .label,
+.menu-item:hover .label {
+    -fx-text-fill: #ffffff;
+}
+.separator:horizontal .line {
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-width: 0.5px 0 0 0;
+}
+
+/* ==========================================================================
+   Buttons & Search Input (Safe Defaults — Inline Styles Still Take Priority)
+   ========================================================================== */
+.button,
+.toggle-button {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-background-radius: 9px;
+    -fx-border-color: rgba(255, 255, 255, 0.10);
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #ececf2;
+    -fx-padding: 6px 12px;
+    -fx-cursor: hand;
+}
+.button:hover,
+.toggle-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+    -fx-border-color: rgba(255, 255, 255, 0.20);
+}
+.button:pressed,
+.toggle-button:selected {
+    -fx-background-color: rgba(192, 132, 252, 0.30);
+    -fx-border-color: rgba(216, 180, 254, 0.45);
+    -fx-text-fill: #ffffff;
+}
+
+.text-field {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 10px;
+    -fx-border-color: rgba(255, 255, 255, 0.10);
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #f3f4f6;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.38);
+    -fx-padding: 7px 12px;
+    -fx-highlight-fill: rgba(192, 132, 252, 0.45);
+    -fx-highlight-text-fill: #ffffff;
+}
+.text-field:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.09);
+    -fx-border-color: rgba(216, 180, 254, 0.55);
+}
+
+/* ==========================================================================
+   Playlist / ListView (Floating Pill Rows)
+   ========================================================================== */
+.list-view,
+.list-view .scroll-pane,
+.list-view .viewport {
+    -fx-background-color: transparent;
+    -fx-padding: 2px;
+}
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-background-insets: 2px 4px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: rgba(236, 236, 242, 0.82);
+    -fx-font-size: 13px;
+    -fx-padding: 7px 12px;
+}
+.list-cell:empty {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.list-cell:filled:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-text-fill: #ffffff;
+    -fx-cursor: hand;
+}
+.list-cell:filled:selected,
+.list-cell:filled:selected:hover {
+    -fx-background-color: linear-gradient(to right, rgba(192, 132, 252, 0.34), rgba(240, 171, 252, 0.22));
+    -fx-border-color: rgba(216, 180, 254, 0.35);
+    -fx-border-insets: 2px 4px;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+/* ==========================================================================
+   Horizontal Sliders (Seek & Volume)
+   ========================================================================== */
+.slider:horizontal .track {
+    -fx-background-color: rgba(255, 255, 255, 0.16);
+    -fx-background-radius: 4px;
+    -fx-pref-height: 4px;
+}
+.slider:horizontal .thumb {
+    -fx-background-color: #f5d0fe;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 11px;
+    -fx-pref-height: 11px;
+    -fx-effect: dropshadow(gaussian, rgba(232, 121, 249, 0.55), 8, 0.25, 0, 0);
+    -fx-cursor: hand;
+}
+.slider:horizontal:hover .thumb {
+    -fx-background-color: #ffffff;
+    -fx-scale-x: 1.22;
+    -fx-scale-y: 1.22;
+}
+
+/* ==========================================================================
+   Vertical EQ Sliders
+   ========================================================================== */
+.slider:vertical .track {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+    -fx-background-radius: 4px;
+    -fx-pref-width: 4px;
+}
+.slider:vertical .thumb {
+    -fx-background-color: #d8b4fe;
+    -fx-background-radius: 6px;
+    -fx-pref-width: 16px;
+    -fx-pref-height: 9px;
+    -fx-effect: dropshadow(gaussian, rgba(192, 132, 252, 0.45), 8, 0.2, 0, 0);
+    -fx-cursor: hand;
+}
+.slider:vertical:hover .thumb {
+    -fx-background-color: #ffffff;
+    -fx-scale-x: 1.12;
+    -fx-scale-y: 1.12;
+}
+.eq-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: rgba(236, 236, 242, 0.62);
+}
+
+/* ==========================================================================
+   Minimalist Floating Scrollbars (Vertical & Horizontal)
+   ========================================================================== */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical {
+    -fx-pref-width: 8px;
+}
+.scroll-bar:horizontal {
+    -fx-pref-height: 8px;
+}
+.scroll-bar .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-background-insets: 1px;
+    -fx-background-radius: 8px;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgba(216, 180, 254, 0.45);
+}
+.scroll-bar .thumb:pressed {
+    -fx-background-color: rgba(216, 180, 254, 0.65);
+}
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-shape: " ";
+}
+
+/* ==========================================================================
+   ComboBox & Dropdown Popups (Themes, Fonts, EQ Presets)
+   ========================================================================== */
+.combo-box {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-background-radius: 9px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+.combo-box:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-border-color: rgba(255, 255, 255, 0.22);
+}
+.combo-box .list-cell {
+    -fx-text-fill: #ececf2;
+    -fx-padding: 5px 10px;
+}
+.combo-box .arrow {
+    -fx-background-color: rgba(255, 255, 255, 0.65);
+}
+
+.combo-box-popup .list-view,
+.combo-box-popup .list-view .scroll-pane,
+.combo-box-popup .list-view .viewport {
+    -fx-background-color: rgba(24, 21, 33, 0.96);
+    -fx-background-radius: 10px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-padding: 4px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 16, 0.18, 0, 6);
+}
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #d8dae5;
+    -fx-padding: 6px 10px;
+}
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:filled:selected,
+.combo-box-popup .list-cell:focused {
+    -fx-background-color: rgba(192, 132, 252, 0.30);
+    -fx-text-fill: #ffffff;
+}
+
+/* ==========================================================================
+   Tooltips
+   ========================================================================== */
+.tooltip {
+    -fx-background-color: rgba(20, 18, 28, 0.94);
+    -fx-background-radius: 8px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-radius: 8px;
+    -fx-text-fill: #ececf2;
+    -fx-font-size: 11.5px;
+    -fx-padding: 6px 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 12, 0.15, 0, 4);
+}
